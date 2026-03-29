@@ -97,13 +97,14 @@ SIMPLE_JWT = {
 }
 
 # Payment Gateways
-KHALTI_PUBLIC_KEY = os.environ.get('KHALTI_PUBLIC_KEY', 'test_public_key_dc74e0fd57cb46cd93832aee0a507256')
-KHALTI_SECRET_KEY = os.environ.get('KHALTI_SECRET_KEY', 'test_secret_key_ae4c1c7b0c6c4c4a8b8b8b8b8b8b8b8b')
+# NOTE: Set these in environment variables on Render (Settings → Environment)
+KHALTI_PUBLIC_KEY = os.environ.get('KHALTI_PUBLIC_KEY', '')
+KHALTI_SECRET_KEY = os.environ.get('KHALTI_SECRET_KEY', '')
 
-ESEWA_MERCHANT_ID = os.environ.get('ESEWA_MERCHANT_ID', 'EPAYTEST')
-ESEWA_SECRET_KEY = os.environ.get('ESEWA_SECRET_KEY', '8gBm/:&EnhH.1/q')
-ESEWA_SUCCESS_URL = os.environ.get('ESEWA_SUCCESS_URL', 'http://127.0.0.1:8000/payment/success/')
-ESEWA_FAILURE_URL = os.environ.get('ESEWA_FAILURE_URL', 'http://127.0.0.1:8000/payment/failure/')
+ESEWA_MERCHANT_ID = os.environ.get('ESEWA_MERCHANT_ID', '')
+ESEWA_SECRET_KEY = os.environ.get('ESEWA_SECRET_KEY', '')
+ESEWA_SUCCESS_URL = os.environ.get('ESEWA_SUCCESS_URL', 'https://yourdomain.onrender.com/payment/success/')
+ESEWA_FAILURE_URL = os.environ.get('ESEWA_FAILURE_URL', 'https://yourdomain.onrender.com/payment/failure/')
 
 # WhatsApp Support
 WHATSAPP_NUMBER = os.environ.get('WHATSAPP_NUMBER', '+9779841234567')
